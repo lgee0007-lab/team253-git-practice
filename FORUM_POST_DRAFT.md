@@ -3,7 +3,8 @@
 Hello, we are Team 253 (Git Happens). We completed the Monash Data Fluency Git
 Tutorial using the `pycalc` exercise.
 
-**Public GitHub repository:** [ADD AFTER CREATION]
+**Public GitHub repository:**
+https://github.com/lgee0007-lab/team253-git-practice
 
 ## Chapter 1 - Installation and setup
 

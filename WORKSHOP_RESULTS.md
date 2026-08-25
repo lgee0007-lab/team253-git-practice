@@ -6,8 +6,10 @@
 - Configured repository-local author details to avoid exposing a personal email.
 - Configured the tutorial's graphical history alias: `git lsd`.
 - Used a plain-text editor workflow and an MIT licence.
-- A GitHub remote, public repository, and collaborator invitations will be added
-  after account login and team confirmation.
+- Created the public GitHub repository:
+  <https://github.com/lgee0007-lab/team253-git-practice>.
+- Invited the other five Team 253 members as repository collaborators; the
+  invitations are pending their acceptance.
 
 ## 2. Git theory
 
@@ -42,8 +44,9 @@ git log --graph --decorate --oneline --all
 - Prepared a `decimals` branch from `main`.
 - Commit 1 changes the first operand conversion from `int` to `float`.
 - Commit 2 applies the requested review change to the second operand as well.
-- The branch is ready to push and use for a pull request after the public remote
-  and collaborators are configured.
+- Pushed `main`, `decimals`, `use-unpacking`, `add-multiplication`, and
+  `add-division` to GitHub. The `decimals` branch is ready for a pull request
+  into `main`.
 
 ## 5. Advanced topics
 
@@ -62,7 +65,6 @@ discussion topics in the tutorial rather than required implementation steps.
    conflict because both inserted code at the same location. We resolved it by
    retaining both operator blocks, removing Git's markers, staging, and
    committing the result.
-4. GitHub is not signed in within the current browser session and GitHub CLI is
-   not installed, so the public remote and collaboration steps require browser
-   login before they can be completed.
-
+4. GitHub CLI was not installed, and the first command-line push required a
+   Git Credential Manager device-flow login. After authorisation, all tutorial
+   branches pushed successfully.
