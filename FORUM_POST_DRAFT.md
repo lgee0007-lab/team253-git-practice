@@ -39,7 +39,8 @@ The `decimals` branch contains one commit allowing the first operand to be a
 decimal and a second review-style commit applying the same change to the second
 operand.
 
-**Pull request:** [ADD AFTER CREATION]
+**Pull request:**
+https://github.com/lgee0007-lab/team253-git-practice/pull/1
 
 ## Chapter 5 - Advanced topics
 

@@ -45,8 +45,8 @@ git log --graph --decorate --oneline --all
 - Commit 1 changes the first operand conversion from `int` to `float`.
 - Commit 2 applies the requested review change to the second operand as well.
 - Pushed `main`, `decimals`, `use-unpacking`, `add-multiplication`, and
-  `add-division` to GitHub. The `decimals` branch is ready for a pull request
-  into `main`.
+  `add-division` to GitHub. Opened the `decimals` pull request into `main`:
+  <https://github.com/lgee0007-lab/team253-git-practice/pull/1>.
 
 ## 5. Advanced topics
 
